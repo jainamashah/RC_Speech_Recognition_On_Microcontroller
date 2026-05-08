@@ -1,0 +1,57 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+
+# --- Generated datasets / logs / artifacts ---
+# (These are reproducible; keep repo lean)
+data/
+dataset/
+logs/
+train/
+models/
+
+# Common ML artifact formats
+*.tflite
+*.keras
+*.h5
+*.pb
+saved_model/
+
+# Downloaded/serialized data
+*.pkl
+
+# Common archives downloaded during experiments
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Logs
+*.log
+
+# Reference exports (e.g., reservoir weights)
+*.npy
+*.npz
+reservoir_Win.*
+reservoir_Win_*
+
+# --- Arduino/TFLite Micro generated model header ---
+run_speech_recognition/model_data.h
+
+train_micro_speech_model.ipynb
+RC_StockPriceRandom.py
+mnist1d-classification.ipynb

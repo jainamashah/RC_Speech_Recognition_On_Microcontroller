@@ -1,0 +1,3 @@
+# Use Python 3.10 or 3.11 for best TensorFlow wheel support on Windows.
+numpy>=1.26
+tensorflow>=2.16; python_version < '3.13'

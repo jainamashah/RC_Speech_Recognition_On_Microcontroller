@@ -1,0 +1,19 @@
+# Generated model header (produced by ../generate_tflite.py)
+model_data.h
+
+# Common Arduino build artifacts (varies by toolchain/IDE)
+build/
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.d
+*.a
+*.lst
+
+# macOS / Windows noise
+.DS_Store
+Thumbs.db
+
+
